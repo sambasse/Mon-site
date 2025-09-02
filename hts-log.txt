@@ -1,0 +1,14 @@
+HTTrack3.49-6 launched on Tue, 02 Sep 2025 10:50:11 at https://www.wikipedia.org/
+(winhttrack https://www.wikipedia.org/ -O "/home/kali/websites/wikipedia2" -%v )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:50:14	Warning: 	Moved Permanently for https://www.wikipedia.org/robots.txt
+10:50:14	Warning: 	File has moved from https://www.wikipedia.org/robots.txt to https://en.wikipedia.org/robots.txt
+10:51:43	Error: 	"Not Found" (404) at link https://www.wikipedia.org/portal/wikipedia.org/assets/img/noimage.png (from https://www.wikipedia.org/)
+
+HTTrack Website Copier/3.49-6 mirror complete in 1 minutes 32 seconds : 11 links scanned, 9 files written (190910 bytes overall) [84997 bytes received at 923 bytes/sec], 169434 bytes transferred using HTTP compression in 5 files, ratio 29%
+(1 errors, 2 warnings, 0 messages)

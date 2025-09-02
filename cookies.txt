@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.wikipedia.org	TRUE	/	FALSE	1999999999	WMF-Last-Access	02-Sep-2025
+.wikipedia.org	TRUE	/	FALSE	1999999999	WMF-Last-Access-Global	02-Sep-2025
+.wikipedia.org	TRUE	/	FALSE	1999999999	GeoIP	BJ:LI:Cotonou:6.37:2.42:v4
+www.wikipedia.org	TRUE	/	FALSE	1999999999	NetworkProbeLimit	0.001
+.wikipedia.org	TRUE	/	FALSE	1999999999	WMF-Uniq	2OaGBNoyOIOi_KMOcqCMUQJiAAEBAFvdSmPO0sob0rcSlmBWhXWkGRmXxs6-n89y
+www.wikipedia.org	TRUE	/	FALSE	1999999999	SameSite	None
+
